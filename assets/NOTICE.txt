@@ -1,0 +1,17 @@
+ASSETS
+
+The Audiliver A is a vector tracing of the owner's existing brand symbol:
+https://audiliverlabs.com/assets/audiliver_logo.png
+Used for this proposed Audiliver GitHub profile. It is not a new logo.
+
+Banner lettering uses Barlow Condensed Black and JetBrains Mono, converted
+to outlines. These typefaces are distributed under the SIL Open Font License.
+No font file or remote font request is required by this banner.
+
+JavaScript, HTML5, CSS3, Node.js, PostgreSQL and Firebase icons are local copies from Devicon:
+https://github.com/devicons/devicon
+Their MIT license is included as DEVICON-LICENSE.txt.
+Product names and marks belong to their respective owners.
+
+Storyline 360, Rise 360, SCORM and xAPI use custom text-only labels.
+These labels are not official logos or certification marks.
